@@ -4,7 +4,7 @@ title:  "The apostrophe's in the wrong place show I'm human"
 date:   2026-10-22
 date_edited:
 comments: true
-nolink: false
+nolink: true
 ---
 
 I've begun to celebrate (slightly) messy human writing.
